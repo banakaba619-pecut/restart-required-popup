@@ -6,7 +6,7 @@ Writes a single honest popup line to entry.txt in the output directory
 
 import os
 
-LINE = "Restart required: your 40 unsaved tabs have been noted and will be sacrificed to a security patch you will never see."
+LINE = "Restart required to finish updating. Yes, again. No, nothing will look different. Yes, the 40 tabs still have to die."
 
 
 def main() -> None:
