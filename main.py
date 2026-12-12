@@ -6,7 +6,7 @@ Writes a single honest popup line to entry.txt in the output directory
 
 import os
 
-LINE = "Restart required to finish updating. Yes, again. No, nothing will look different. Yes, the 40 tabs still have to die."
+LINE = "Restart required in 15 seconds. Your video render is at 99% after 6 hours and 40 unsaved tabs. The update adds a 'New' badge to an app you uninstalled in 2023. [Restart now] [Start over]"
 
 
 def main() -> None:
